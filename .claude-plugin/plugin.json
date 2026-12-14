@@ -1,9 +1,18 @@
 {
   "name": "whatsinfinity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work your WhatsInfinity WhatsApp CRM from Claude: daily briefing, sales and delivery reports, follow-ups and contact import.",
-  "author": { "name": "WhatsInfinity", "url": "https://whatsinfinity.com" },
+  "author": {
+    "name": "WhatsInfinity",
+    "url": "https://whatsinfinity.com"
+  },
   "homepage": "https://whatsinfinity.com",
   "license": "MIT",
-  "keywords": ["whatsapp", "crm", "leads", "sales"]
+  "keywords": [
+    "whatsapp",
+    "crm",
+    "leads",
+    "sales"
+  ],
+  "privacyPolicyUrl": "https://whatsinfinity.com/privacy#ai-assistants"
 }
