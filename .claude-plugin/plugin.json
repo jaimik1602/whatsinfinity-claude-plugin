@@ -1,6 +1,6 @@
 {
   "name": "whatsinfinity",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work your WhatsInfinity WhatsApp CRM from Claude: daily briefing, sales and delivery reports, follow-ups and contact import.",
   "author": {
     "name": "WhatsInfinity",
@@ -14,5 +14,10 @@
     "leads",
     "sales"
   ],
-  "privacyPolicyUrl": "https://whatsinfinity.com/privacy#ai-assistants"
+  "privacyPolicyUrl": "https://whatsinfinity.com/privacy#ai-assistants",
+  "displayName": "WhatsInfinity",
+  "supportUrl": "https://whatsinfinity.com/support",
+  "documentationUrl": "https://whatsinfinity.com/help/claude",
+  "termsOfServiceUrl": "https://whatsinfinity.com/terms",
+  "repository": "https://github.com/jaimik1602/whatsinfinity-claude-plugin"
 }
