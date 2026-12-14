@@ -1,0 +1,34 @@
+# WhatsInfinity for Claude
+
+Work your [WhatsInfinity](https://whatsinfinity.com) WhatsApp CRM from Claude. This plugin connects Claude to the
+WhatsInfinity MCP server and adds four skills.
+
+## What you need
+
+A WhatsInfinity account. Only the account owner can connect; team member accounts cannot.
+
+## Connect
+
+Install the plugin, then sign in when Claude asks. You choose **view only** or **view and change** on the
+WhatsInfinity consent page.
+
+## Skills
+
+- **daily-briefing**: chats waiting, follow-ups due, pipeline value
+- **weekly-sales-report**: leads by source, win rate, message delivery, team results
+- **follow-up-cleanup**: clear overdue follow-ups one by one
+- **import-contacts**: add contacts with a preview, confirmation and undo
+
+## What it sends and what it never does
+
+The plugin contains only text instructions and the address of one server, `https://whatsinfinity.com/mcp/v1`.
+It runs no code on your computer.
+
+- WhatsInfinity never returns phone numbers, email addresses or WhatsApp message text to Claude.
+- Claude cannot send WhatsApp messages or broadcasts through it.
+- If you paste a contact list to import it, those names and numbers pass through Claude. To avoid that, use the
+  upload link instead.
+
+Guide: https://whatsinfinity.com/help/claude
+
+Privacy: https://whatsinfinity.com/privacy#ai-assistants

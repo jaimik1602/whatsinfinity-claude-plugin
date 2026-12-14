@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "whatsinfinity": { "type": "http", "url": "https://whatsinfinity.com/mcp/v1" }
+  }
+}
