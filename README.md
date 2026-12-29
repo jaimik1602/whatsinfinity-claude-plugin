@@ -17,7 +17,7 @@ WhatsInfinity consent page.
 - **daily-briefing**: chats waiting, follow-ups due, pipeline value
 - **weekly-sales-report**: leads by source, win rate, message delivery, team results
 - **follow-up-cleanup**: clear overdue follow-ups one by one
-- **import-contacts**: add contacts with a preview, confirmation and undo
+- **import-contacts**: add contacts or leads from an Excel or CSV file into groups, every column kept as custom fields, rows without a number kept too; preview, confirmation and undo
 - **create-template**: write a WhatsApp template, check it against Meta's rules, save a draft or submit it for approval
 - **build-flow**: plan a follow-up flow from your approved templates within your plan's limits
 

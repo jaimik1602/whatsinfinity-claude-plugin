@@ -1,7 +1,7 @@
 {
   "name": "whatsinfinity",
-  "version": "1.1.0",
-  "description": "Work your WhatsInfinity WhatsApp CRM from Claude: daily briefing, sales and delivery reports, follow-ups, contact import, WhatsApp templates and automation flows.",
+  "version": "1.2.0",
+  "description": "Work your WhatsInfinity WhatsApp CRM from Claude: daily briefing, reports, follow-ups, Excel contact and lead import into groups, WhatsApp templates and automation flows.",
   "author": {
     "name": "WhatsInfinity",
     "url": "https://whatsinfinity.com"
